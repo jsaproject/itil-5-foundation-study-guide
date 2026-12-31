@@ -178,7 +178,7 @@ No ITIL Foundation (Version 5), a dimensão de organizações e pessoas inclui c
 
 - **Guia completo e flashcards:** [ITIL 5 Foundation no PassIT](https://passitstudy.com/pt-br/guides/itil_5_foundation/)
 - **Mais questões comentadas:** [Questões grátis ITIL 5 Foundation](https://passitstudy.com/pt-br/certifications/itil_5_foundation/practice/)
-- **Simulado grátis cronometrado sem cadastro:** [Iniciar simulado ITIL 5 Foundation](https://passitstudy.com/pt-br/demo/itil_5_foundation/#demo)
+- **Simulado grátis cronometrado sem cadastro:** [Iniciar simulado ITIL 5 Foundation](https://passitstudy.com/pt-br/exam/itil_5_foundation/)
 - **Banco completo (3.470 questões explicadas, 120 flashcards, 59 resumos, 7 capítulos, €2,99 pagamento único sem assinatura):** [Pacote ITIL 5 Foundation](https://passitstudy.com/pt-br/certifications/itil_5_foundation/)
 
 ## Aviso
