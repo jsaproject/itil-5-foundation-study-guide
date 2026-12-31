@@ -178,7 +178,7 @@ In ITIL Foundation (Version 5), the organizations and people dimension includes 
 
 - **Full online study guide & flashcards:** [ITIL 5 Foundation Study Guide on PassIT](https://passitstudy.com/en/guides/itil_5_foundation/)
 - **5 more explained exam questions:** [ITIL 5 Foundation Free Exam Questions](https://passitstudy.com/en/certifications/itil_5_foundation/practice/)
-- **Free timed mock (no sign-up):** [Start free ITIL 5 Foundation mock exam](https://passitstudy.com/en/demo/itil_5_foundation/#demo)
+- **Free practice exam (no sign-up):** [Start free ITIL 5 Foundation practice exam](https://passitstudy.com/en/exam/itil_5_foundation/)
 - **Complete bank (3,470 explained questions, 120 flashcards, 59 cheat-sheet cards, 7 guide chapters, €2.99 one-time, no subscription):** [ITIL 5 Foundation Certification Pack](https://passitstudy.com/en/certifications/itil_5_foundation/)
 
 ## Disclaimer
