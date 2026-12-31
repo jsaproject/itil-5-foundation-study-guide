@@ -178,7 +178,7 @@ En ITIL Foundation (Version 5), la dimensión de organizaciones y personas inclu
 
 - **Guía completa y flashcards:** [ITIL 5 Foundation en PassIT](https://passitstudy.com/guides/itil_5_foundation/)
 - **Más preguntas explicadas:** [Preguntas gratis ITIL 5 Foundation](https://passitstudy.com/certifications/itil_5_foundation/practice/)
-- **Simulacro gratis cronometrado sin registro:** [Probar simulacro ITIL 5 Foundation](https://passitstudy.com/demo/itil_5_foundation/#demo)
+- **Examen online gratis sin registro:** [Hacer examen online ITIL 5 Foundation](https://passitstudy.com/exam/itil_5_foundation/)
 - **Banco completo (3470 preguntas explicadas, 120 flashcards, 59 chuletas, 7 capítulos, 2,99 € pago único sin suscripción):** [Pack ITIL 5 Foundation](https://passitstudy.com/certifications/itil_5_foundation/)
 
 ## Aviso
